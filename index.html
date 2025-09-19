@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome on Browser</h1>
+    <p id="demo">This will change after Script excecute</p>
+    <p id="outerDemo"></p>
+    <script src="demo.js"/>
+    <script>
+        firstName = "Hrishikesh"
+        //document.getElementById("demo").innerHTML="<h3>Hello in JS code</h3>"
+        document.getElementById("demo").textContent = `Hello ${firstName}`
+        console.log(`Hello ${firstName} in console`)
+    </script>
+</body>
+</html>
